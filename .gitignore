@@ -1,0 +1,12 @@
+Python3*
+test.*
+archived/
+.vscode/
+backup.docx
+
+data/
+submissions/
+*.csv
+*.xls
+__pycache__/
+.ipynb_checkpoints/
